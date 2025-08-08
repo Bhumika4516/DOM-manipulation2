@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - HTML, CSS, JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Task 2 - ApexPlanet</h1>
+
+    <!-- 1. Contact Form -->
+    <section>
+        <h2>Contact Form</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <textarea id="message" placeholder="Message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <!-- 3. Responsive Layout -->
+    <section>
+        <h2>Responsive Layout</h2>
+        <div class="grid-container">
+            <div class="grid-item">Item 1</div>
+            <div class="grid-item">Item 2</div>
+            <div class="grid-item">Item 3</div>
+            <div class="grid-item">Item 4</div>
+        </div>
+    </section>
+
+    <!-- 4. Dynamic To-Do List -->
+    <section>
+        <h2>To-Do List</h2>
+        <input type="text" id="todoInput" placeholder="Add a task">
+        <button id="addTaskBtn">Add</button>
+        <ul id="todoList"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

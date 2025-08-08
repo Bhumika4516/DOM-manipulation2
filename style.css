@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background: teal;
+    color: white;
+    padding: 1rem;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    margin: auto;
+    gap: 10px;
+}
+
+input, textarea, button {
+    padding: 10px;
+    font-size: 1rem;
+}
+
+button {
+    background: teal;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkcyan;
+}
+
+/* Responsive Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    padding: 1rem;
+}
+
+.grid-item {
+    background: lightgray;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* To-do list */
+#todoList {
+    list-style: none;
+    padding: 0;
+}
+
+#todoList li {
+    display: flex;
+    justify-content: space-between;
+    background: #f2f2f2;
+    padding: 8px;
+    margin: 5px auto;
+    max-width: 300px;
+}
+
+#todoList li button {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
